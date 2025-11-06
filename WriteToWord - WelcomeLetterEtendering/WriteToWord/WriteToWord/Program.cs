@@ -1,0 +1,227 @@
+﻿using DocumentFormat.OpenXml;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Wordprocessing;
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Xml.Linq;
+using A = DocumentFormat.OpenXml.Drawing;
+using DW = DocumentFormat.OpenXml.Drawing.Wordprocessing;
+using PIC = DocumentFormat.OpenXml.Drawing.Pictures;
+
+class Program
+{
+    static void Main()
+    {
+        string templatePath = "Vendor Registration Certificate Template.docx";
+        string outputPath = "output_welcome_letter.docx";
+
+
+        File.Copy(templatePath, outputPath, true);
+
+        // Create a new document
+        using (WordprocessingDocument wordDoc = WordprocessingDocument.Open(outputPath, true))
+        {
+            var mainPart = wordDoc.MainDocumentPart;
+
+            // You can now write to the document body
+            var body = mainPart.Document.Body;
+
+
+            foreach (var paragraph in body.Descendants<Paragraph>())
+            {
+                var runs = paragraph.Elements<Run>().ToList();
+                string paragraphText = string.Join("", runs.Select(r => r.InnerText));
+                
+                
+
+                foreach (var text in body.Descendants<Text>())
+                {
+                    if (text.Text.Contains("vendor_ref_placeholder"))
+                    {
+                        
+                    }
+                    text.Text = text.Text.Replace("vendor_ref", "***vendorreference_from_k2***");
+                    text.Text = text.Text.Replace("vendor_code", "***vendorcode_from_k2***");
+                    text.Text = text.Text.Replace("issue_date", "***issuedate_from_k2***");
+                    text.Text = text.Text.Replace("expiry_date", "***expirydate_from_k2***");
+                    text.Text = text.Text.Replace("tra_ref_no", "***traref_no_from_k2***");
+                    text.Text = text.Text.Replace("vendor_name", "***vendorname_from_k2***");
+                    text.Text = text.Text.Replace("vendor_category", "***vendorcategory_from_k2***");
+                    //Console.WriteLine(text.Text + "!!");
+                    
+                }
+
+
+                //Run newRun = new Run(new Text(paragraphText));
+                //paragraph.Append(newRun);
+
+            }
+
+
+
+
+
+
+            //mainPart.Document.Append(body);
+            mainPart.Document.Save();
+        }
+
+        Console.WriteLine("Word document created successfully.");
+    }
+
+    static Paragraph CreateParagraph(string text)
+    {
+        return new Paragraph(new Run(new Text(text)));
+    }
+
+    static Paragraph CreateHeading(string text)
+    {
+        return new Paragraph(
+            new ParagraphProperties(new ParagraphStyleId() { Val = "Heading1" }),
+            new Run(new Text(text))
+        );
+    }
+ 
+    static Paragraph CreateMixedBoldParagraph(string boldText, string normalText)
+    {
+        // Normal text run
+
+
+        // Set RTL properties
+        RunProperties R2LProps = new RunProperties();
+        //R2LProps.RightToLeftText = new RightToLeftText(); // RTL for run
+
+        Run normalRun = new Run(R2LProps,new Text(normalText));
+
+        // Bold text run
+        RunProperties boldProps = new RunProperties(new Bold());
+        //boldProps.RightToLeftText = new RightToLeftText(); // RTL for run
+        
+        //run.Append(runProps);
+        Run boldRun = new Run(boldProps, new Text(boldText));
+        var colonRun = new Run(
+            new RunProperties(new RightToLeftText()),
+            new Text("\u200F:\u200F") // U+200F is Right-to-Left Mark
+        );
+        Paragraph prgph = new Paragraph();
+        if (normalText == "")
+        {
+            prgph.Append(boldRun, normalRun);
+            //= new Paragraph(boldRun, normalRun);
+        }
+        else
+        {
+            prgph.Append(boldRun, colonRun, normalRun);
+            //Paragraph prgph = new Paragraph(boldRun, colonRun, normalRun);
+        }
+        ParagraphProperties paraProps = new ParagraphProperties();
+        //paraProps.BiDi = new BiDi(); // Sets paragraph as bidirectional (RTL)
+        prgph.Append(paraProps);
+        // Combine runs into one paragraph
+        return prgph;
+    }
+
+    static Paragraph CreateUnderlinedCenteredParagraph(string text)
+    {
+        // Set run properties: underline
+        RunProperties runProps = new RunProperties();
+        RunProperties boldProps = new RunProperties(new Bold());
+
+        
+        //boldProps.RightToLeftText = new RightToLeftText(); // RTL for run
+        runProps.Append(new Underline() { Val = UnderlineValues.Single });
+
+        // Create run with text
+        Run run = new Run();
+        run.Append(runProps);
+        run.Append(boldProps);
+        run.Append(new Text(text));
+
+        // Set paragraph properties: center alignment
+        ParagraphProperties paraProps = new ParagraphProperties();
+        paraProps.Append(new Justification() { Val = JustificationValues.Center });
+
+        // Combine everything into paragraph
+        Paragraph paragraph = new Paragraph();
+        //paraProps.BiDi = new BiDi(); // Sets paragraph as bidirectional (RTL)
+        paragraph.Append(paraProps);
+        paragraph.Append(run);
+
+        return paragraph;
+    }
+
+    static Paragraph CreateStyledParagraph(string text, bool bold = false, bool underline = false, bool centered = false, string hexColor = "FF0000")
+    {
+        // Create run properties
+        RunProperties runProps = new RunProperties();
+        //runProps.RightToLeftText = new RightToLeftText(); // RTL for run
+
+        if (bold)
+            runProps.Append(new Bold());
+
+        if (underline)
+            runProps.Append(new Underline() { Val = UnderlineValues.Single });
+
+        if (!string.IsNullOrEmpty(hexColor))
+            runProps.Append(new Color() { Val = hexColor }); // "FF0000" = red
+
+        // Create the run
+        Run run = new Run();
+        run.Append(runProps);
+        run.Append(new Text(text));
+
+        // Paragraph properties
+        Paragraph paragraph = new Paragraph();
+        
+        if (centered)
+        {
+            ParagraphProperties paraProps = new ParagraphProperties(
+                new Justification() { Val = JustificationValues.Center }
+                
+            );
+            //paraProps.BiDi = new BiDi(); // Sets paragraph as bidirectional (RTL)
+            paragraph.Append(paraProps);
+        }
+        ParagraphProperties paraProps2 = new ParagraphProperties();
+        //paraProps2.BiDi = new BiDi(); // Sets paragraph as bidirectional (RTL)
+        paragraph.Append(paraProps2);
+
+        paragraph.Append(run);
+        return paragraph;
+    }
+
+    static Drawing CreateImageElement(string relationshipId, long cx, long cy)
+    {
+        return new Drawing(
+            new DW.Inline(
+                new DW.Extent() { Cx = cx, Cy = cy },
+                new DW.DocProperties() { Id = 1U, Name = "Image" },
+                new DW.NonVisualGraphicFrameDrawingProperties(new A.GraphicFrameLocks() { NoChangeAspect = true }),
+                new A.Graphic(
+                    new A.GraphicData(
+                        new PIC.Picture(
+                            new PIC.NonVisualPictureProperties(
+                                new PIC.NonVisualDrawingProperties() { Id = 0U, Name = "Image" },
+                                new PIC.NonVisualPictureDrawingProperties()
+                            ),
+                            new PIC.BlipFill(
+                                new A.Blip() { Embed = relationshipId },
+                                new A.Stretch(new A.FillRectangle())
+                            ),
+                            new PIC.ShapeProperties(
+                                new A.Transform2D(
+                                    new A.Offset() { X = 0, Y = 0 },
+                                    new A.Extents() { Cx = cx, Cy = cy }
+                                ),
+                                new A.PresetGeometry(new A.AdjustValueList()) { Preset = A.ShapeTypeValues.Rectangle }
+                            )
+                        )
+                    )
+                    { Uri = "http://schemas.openxmlformats.org/drawingml/2006/picture" }
+                )
+            )
+        );
+    }
+}

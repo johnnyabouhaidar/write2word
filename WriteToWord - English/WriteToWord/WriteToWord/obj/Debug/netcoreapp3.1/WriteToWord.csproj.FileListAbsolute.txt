@@ -1,0 +1,90 @@
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.exe
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.deps.json
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.json
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.dev.json
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.Framework.dll
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.AssemblyReference.cache
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfoInputs.cache
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfo.cs
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CoreCompileInputs.cache
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CopyComplete
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\johnny.abouhaidar\source\repos\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.exe
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.deps.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToW.6A2C86EB.Up2Date
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.exe
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.deps.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToW.6A2C86EB.Up2Date
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord - Arabic\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.exe
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.deps.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToW.6A2C86EB.Up2Date
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Administrator\Desktop\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.genruntimeconfig.cache
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.exe
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.deps.json
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.json
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.runtimeconfig.dev.json
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.AssemblyReference.cache
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfoInputs.cache
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.AssemblyInfo.cs
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.csproj.CoreCompileInputs.cache
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToW.6A2C86EB.Up2Date
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.dll
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.pdb
+C:\Users\Johnny Abou Haidar\Desktop\Work\Oman\OBB\johnny\WriteToWord - English\WriteToWord\WriteToWord\obj\Debug\netcoreapp3.1\WriteToWord.genruntimeconfig.cache
